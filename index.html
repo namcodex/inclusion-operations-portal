@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>School Inclusion Office | Cover and Timetable</title>
+<title>Private School | Inclusion Staff Scheduling</title>
 
 <style>
 :root{--bg:#f3f6f5;--card:#fff;--ink:#24343a;--muted:#66757c;--line:#dfe7e5;--navy:#243b63;--navy-soft:#e9eef7;--teal:#23847f;--teal-soft:#e4f3f1;--gold:#c9962b;--gold-soft:#fbf2dd;--blue:#3b78ae;--blue-soft:#e8f1f8;--red:#b44d5f;--red-soft:#f9e9ec;--purple:#7864aa;--purple-soft:#f0ecf8;--shadow:0 10px 28px rgba(30,55,62,.07)}
@@ -45,204 +45,36 @@
 @media(max-width:1000px){.topbar .right{gap:7px}.storage-status{display:none}.backup-btn{font-size:10px;padding:5px 7px}}
 @media(max-width:720px){.topbar .right{width:100%;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px}.storage-actions{width:100%;justify-content:flex-end}.date-day,#topRole{display:none}.backup-btn{min-height:29px}}
 
-
-/* Institutional school portal styling: ADEK-inspired clarity, not ADEK branding. */
-:root{
- --bg:#f5f7f6;--card:#ffffff;--ink:#24353a;--muted:#58696d;--line:#d8e1de;
- --navy:#173e49;--navy-soft:#e8f0ef;--teal:#176b68;--teal-soft:#e5f2f0;
- --gold:#b28b45;--gold-soft:#f8f1e4;--blue:#376f91;--blue-soft:#eaf2f6;
- --red:#a94a4a;--red-soft:#f8eaea;--purple:#655b87;--purple-soft:#f0eef5;
- --shadow:none;
-}
-html,body{background:var(--bg);color:var(--ink);font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;font-size:16px;line-height:1.55;letter-spacing:0}
-body{font-weight:400}
-h1,h2,h3{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;color:var(--navy);letter-spacing:0;line-height:1.25}
-h1{font-size:30px;font-weight:700}h2{font-size:23px;font-weight:700}h3{font-size:18px;font-weight:700}
-.small,.muted.small,.footer-note{font-size:13px}.muted{color:#58696d}
-#login{background:#fff;grid-template-columns:minmax(0,1.05fr) minmax(390px,.95fr)}
-.hero{min-height:590px;padding:46px;background:#eef3f1;justify-content:space-between}
-.hero:before{background:linear-gradient(90deg,rgba(23,62,73,.05) 1px,transparent 1px),linear-gradient(rgba(23,62,73,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(135deg,black,transparent 86%)}
-.hero:after{height:5px;background:var(--gold)}
-.hero-brand{margin:0}.hero-brand img{border-radius:4px;box-shadow:none;border:1px solid var(--line);background:#fff}
-.hero-brand strong{color:var(--navy);font-size:18px}.hero-brand span{color:#58696d;font-size:13px}
-.hero-copy{max-width:640px;margin-top:auto}.hero h1{color:var(--navy);font-size:clamp(34px,4vw,46px);line-height:1.12;max-width:15ch;margin-bottom:14px}
-.hero-copy p{color:#45595e;font-size:17px;line-height:1.6}
-.roles-panel{padding:clamp(28px,4vw,58px);gap:16px}.roles-panel h2{font-size:28px}.roles-panel>div:first-child p{font-size:15px}
-.role-choice{border-radius:5px;border:1px solid var(--line);padding:17px;box-shadow:none;transition:border-color .15s ease,background .15s ease}
-.role-choice:hover{background:#f8fbfa;border-color:var(--teal);transform:none;box-shadow:none}
-.role-icon{border-radius:4px;background:var(--navy-soft);color:var(--navy)}
-.role-choice strong{font-size:15px;color:var(--ink)}.role-choice span{font-size:13px}
-.demo-note{border-radius:4px;border:1px solid #e6dcc8;background:#faf7f0;color:#665534;font-size:13px;line-height:1.6}
-.shell{grid-template-columns:238px minmax(0,1fr);background:var(--bg)}
-.sidebar{background:#fff;color:var(--ink);border-right:1px solid var(--line);padding:20px 14px;gap:5px;box-shadow:none}
-.brand{border-bottom:1px solid var(--line);margin:0 0 12px;padding:2px 7px 18px}.brand img{width:42px;height:42px;border-radius:4px;border:1px solid var(--line);padding:2px}
-.brand strong{font-size:14px;color:var(--navy);font-weight:700}.brand span{font-size:12px;color:var(--muted)}
-.nav-label{font-size:11px;color:#6c7a7d;letter-spacing:.08em;font-weight:700;padding:12px 10px 5px}
-.navbtn{color:#42565b;border-radius:4px;padding:10px 11px;font-size:14px;font-weight:600;gap:10px;min-height:42px}
-.navbtn:hover{background:#f2f6f5;color:var(--navy)}.navbtn.active{background:#e8f1ef;color:#155d59;box-shadow:inset 3px 0 var(--teal)}
-.navico{font-size:16px}.navico svg{width:18px;height:18px;stroke-width:1.8}
-.side-bottom{border-top:1px solid var(--line)}.user-chip{background:#f7f9f8;color:var(--ink);border:1px solid var(--line);border-radius:4px}.user-chip strong{color:var(--navy)}
-.workspace{background:var(--bg)}.topbar{height:auto;min-height:68px;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line);box-shadow:none}
-.topbar .pill{background:transparent;color:var(--navy);border:1px solid var(--line);border-radius:3px;font-size:11px;letter-spacing:.04em;font-weight:700}
-.datebox{border:1px solid #cbd7d3;border-radius:4px;font-size:14px;min-height:42px;padding:8px 11px;color:var(--ink)}
-.btn{background:var(--navy);border-radius:4px;min-height:42px;padding:9px 15px;font-weight:700;font-size:14px;box-shadow:none}
-.btn:hover{filter:brightness(1.08)}.btn.secondary{background:#fff;color:var(--navy);border:1px solid #bccbc6}.btn.teal{background:var(--teal)}.btn.gold{background:var(--gold)}
-.btn.smallbtn{font-size:13px;min-height:36px;border-radius:4px}
-.pill{border-radius:3px;font-size:12px;padding:4px 8px;font-weight:700}
-.page{max-width:1500px;padding:28px 30px 46px}
-.page-head{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px;align-items:center}
-.page-head h1{font-size:29px;font-weight:700}.page-head p{font-size:15px;line-height:1.55;margin-top:5px}
-.card,.metric-card{background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:none;padding:18px}
-.card + .card{margin-top:14px}.section-title{margin:0 0 12px;align-items:center}.section-title h3{font-size:18px;margin:0}.section-title p{font-size:13px;margin-top:3px}
-.metric-grid{gap:12px;margin:14px 0 18px}.metric-card{border-top:3px solid var(--teal);padding:14px 16px;border-radius:3px}.metric-card .metric-icon{display:none}.metric-card .metric-value{font-family:Arial,sans-serif;color:var(--navy);font-size:30px;font-weight:700}.metric-card .metric-label{font-size:14px;color:#34484d;font-weight:700}.metric-card .metric-help{font-size:13px;color:var(--muted)}
-.quick-actions{gap:10px;margin:16px 0 18px}.quick-action{min-height:76px;padding:13px;border-radius:4px;box-shadow:none;border:1px solid var(--line);gap:11px}.quick-action:hover{background:#f7faf9;border-color:#a9c6bf;transform:none}.qa-icon{width:36px;height:36px;border-radius:4px;background:#edf4f2;color:var(--teal)}.quick-action strong{font-size:14px;color:var(--navy)}.quick-action span{font-size:13px;line-height:1.4}
-.form-grid{gap:12px 16px}.field label{font-size:14px;color:#3e5358;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea,.control{border:1px solid #cbd7d3;border-radius:4px;min-height:44px;padding:9px 11px;font-size:15px;color:var(--ink)}.field textarea{min-height:84px}
-.details-form{border:1px solid var(--line);border-radius:4px;background:#fff;padding:14px 16px}.details-form summary{font-size:15px;color:var(--navy)}
-.filterbar{gap:12px;margin-bottom:16px}.filterbar .field{min-width:190px}.table-wrap{border:1px solid var(--line);border-radius:4px;box-shadow:none}
-table{font-size:14px;min-width:760px}th,td{padding:12px 13px}th{background:#edf3f1;color:#344c50;font-size:13px;text-transform:none;letter-spacing:0;font-weight:700;border-bottom:1px solid #d7e1dd}td{font-size:14px;line-height:1.45;color:#2e4146}tbody tr:nth-child(even){background:#fbfcfc}tbody tr:hover{background:#f4f8f6}
-.subline{font-size:12px;color:#5f7074;margin-top:2px}.status{font-size:12px;font-weight:700;border-radius:3px;padding:5px 8px}
-.group-heading{background:#eef3f1;border:1px solid var(--line);border-radius:3px;padding:11px 13px;margin:15px 0 7px}.group-heading strong{font-size:15px;color:var(--navy)}.group-heading span{font-size:13px}
-.support-item,.staff-option{border-radius:4px;padding:13px}.support-item strong,.staff-option strong{font-size:14px}.support-item small,.staff-option small{font-size:13px}
-.period-chips label{border-radius:4px;font-size:13px;padding:7px 10px}.legend span{font-size:13px}.swatch{width:10px;height:10px;border-radius:2px}
-.notice,.success-note{font-size:14px;line-height:1.6;border-radius:4px}.empty{font-size:14px;padding:24px}.session-card{border-radius:3px;padding:12px 14px}.session-card strong{font-size:14px}.session-card small{font-size:13px}
-.modal{border-radius:5px;padding:23px}.xbtn{border-radius:4px}.footer-note{font-size:12px}
-.daily-board,.timetable-preview-card,.therapy-board{margin-top:15px}.daily-board .section-title,.timetable-preview-card .section-title,.therapy-board .section-title{padding-bottom:8px;border-bottom:1px solid var(--line)}
-@media(max-width:1000px){.shell{grid-template-columns:205px minmax(0,1fr)}.page{padding:23px 18px 38px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:720px){.sidebar{background:#fff}.navbtn{border-radius:3px}.topbar{padding:10px 14px}.page{padding:19px 13px 34px}.page-head h1{font-size:25px}.metric-grid{grid-template-columns:1fr 1fr}.quick-actions{grid-template-columns:1fr 1fr}.quick-action{min-height:88px}.form-grid{grid-template-columns:1fr}.table-wrap{border-radius:3px}table{min-width:760px}}
-@media(max-width:420px){.metric-grid,.quick-actions{grid-template-columns:1fr}.hero{min-height:270px;padding:22px}.hero h1{font-size:32px}.roles-panel{padding:22px}}
-@media print{body{background:#fff;font-family:Arial,sans-serif}.card,.metric-card{box-shadow:none;border:1px solid #bbb}.daily-board,.timetable-preview-card,.therapy-board{break-inside:avoid}}
-
-
-/* Formal school administration theme: inspired by public education portals, not an ADEK-branded service. */
-:root{--bg:#f4f6f8;--card:#fff;--ink:#222b36;--muted:#5d6875;--line:#d8dee7;--navy:#173f8a;--navy-soft:#eaf0fb;--teal:#176b78;--teal-soft:#e8f2f4;--gold:#b68b28;--gold-soft:#f7f1df;--blue:#1f5eaa;--blue-soft:#e8f0fb;--red:#a94452;--red-soft:#f8e9ec;--purple:#675b91;--purple-soft:#efedf6;--shadow:none}
-html,body{font-family:Arial,"Segoe UI",sans-serif;font-size:15px;line-height:1.5;background:#f4f6f8;color:#222b36}
-button,input,select,textarea{font-family:Arial,"Segoe UI",sans-serif}
-h1,h2,h3{font-family:Arial,"Segoe UI",sans-serif;letter-spacing:0;color:#1d2939}
-h1{font-size:28px;font-weight:700}h2{font-size:21px;font-weight:700}h3{font-size:18px;font-weight:700}
-#login{display:block;min-height:100vh;background:#f4f6f8}
-#login .hero{min-height:68px;height:68px;padding:0 5vw;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;background:#17469a;border:0}
-#login .hero:after{display:none}
-#login .hero-brand{margin:0;gap:12px}
-#login .hero-brand img{width:42px;height:42px;border:1px solid rgba(255,255,255,.65);border-radius:2px;box-shadow:none;padding:2px;background:#fff}
-#login .hero-brand strong{color:#fff;font-size:17px;font-weight:700}
-#login .hero-brand span{color:#e5ecfa;font-size:12px}
-#login .hero-copy{display:none}
-#login .roles-panel{max-width:680px;margin:54px auto 0;padding:0 26px 48px;gap:13px;justify-content:flex-start}
-#login .roles-panel h2{font-size:25px;margin-top:10px!important}
-#login .roles-panel>div:first-child p{font-size:15px;color:#596575}
-#login .roles-panel .pill{background:#eaf0fb;color:#17469a;border:1px solid #d6e0f2;border-radius:2px}
-#login .role-choice{background:#fff;border:1px solid #cfd7e3;border-left:4px solid #17469a;border-radius:2px;padding:17px 18px;box-shadow:none;min-height:78px}
-#login .role-choice:hover{background:#f8faff;border-color:#9db4dc;transform:none}
-#login .role-icon{width:38px;height:38px;background:#eaf0fb;color:#17469a;border-radius:2px;flex-shrink:0}
-#login .role-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-#login .role-choice strong{font-size:15px;color:#1f2937}
-#login .role-choice span{font-size:13px;line-height:1.45}
-#login .demo-note{background:#fff;border:1px solid #d8dee7;border-left:4px solid #b68b28;color:#5a4b27;border-radius:2px;font-size:13px;line-height:1.55}
-#app .shell{position:relative;display:grid;grid-template-columns:242px minmax(0,1fr);grid-template-rows:1fr;min-height:100vh;padding-top:62px;background:#f4f6f8}
-#app .workspace{min-width:0;background:#f4f6f8}
-#app .topbar{position:absolute;left:0;right:0;top:0;width:100%;height:62px;min-height:62px;padding:0 24px;background:#17469a;border:0;color:#fff;box-shadow:none;z-index:30}
-#app .topbar .left,#app .topbar .right{color:#fff}
-#app .topbar .left .pill{color:#fff;border:1px solid rgba(255,255,255,.42);background:transparent;border-radius:2px}
-#app .topbar .muted,#app .topbar .small,#app .topbar .date-day{color:#f0f4fc}
-#app .topbar .datebox{background:#fff;border:1px solid #d7e0ed;border-radius:2px;color:#253449;min-height:37px}
-#app .storage-status{color:#fff}
-#app .topbar .btn.secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:2px}
-#app .sidebar{background:#fff;border-right:1px solid #d5dce5;box-shadow:none;padding:18px 12px;min-height:calc(100vh - 62px);gap:4px}
-#app .brand{padding:3px 8px 16px;margin-bottom:7px;border-bottom:1px solid #dce2ea}
-#app .brand img{width:38px;height:38px;border:1px solid #d9dfe8;border-radius:2px}
-#app .brand strong{font-size:14px;color:#17469a}
-#app .brand span{font-size:12px;color:#5d6875}
-#app .nav-label{font-size:11px;color:#667386;font-weight:700;letter-spacing:.04em;padding:12px 10px 5px}
-#app .navbtn{min-height:42px;padding:10px 11px;font-size:14px;font-weight:600;color:#364457;border-radius:2px;gap:10px}
-#app .navbtn:hover{background:#f2f5fa;color:#17469a}
-#app .navbtn.active{background:#eaf0fb;color:#17469a;box-shadow:inset 3px 0 #17469a}
-#app .navico{width:21px;display:grid;place-items:center;color:currentColor}
-#app .navico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-#app .side-bottom{border-top:1px solid #dce2ea}
-#app .user-chip{border:1px solid #dce2ea;background:#f8f9fb;border-radius:2px;font-size:12px}
-#app .user-chip strong{font-size:13px;color:#17469a}
-#app .page{max-width:1600px;padding:25px 30px 44px}
-#app .page-head{border-bottom:1px solid #d5dce5;padding-bottom:15px;margin-bottom:18px;align-items:flex-end}
-#app .page-head h1{font-size:27px;color:#202b3a}
-#app .page-head p{font-size:14px;color:#596575;margin-top:4px}
-#app .official-kicker{font-size:11px;color:#17469a;font-weight:700;letter-spacing:.07em}
-#app .card,#app .metric-card{border:1px solid #d5dce5;border-radius:2px;box-shadow:none;background:#fff}
-#app .card{padding:17px}
-#app .btn{background:#17469a;border-radius:2px;box-shadow:none;font-size:14px;min-height:39px;padding:8px 14px}
-#app .btn.secondary{background:#fff;color:#17469a;border:1px solid #9caec8}
-#app .btn.teal{background:#176b78}
-#app .btn.gold{background:#b68b28;color:#fff}
-#app .btn.smallbtn{min-height:33px;font-size:13px;padding:6px 10px}
-#app .pill{border-radius:2px;font-size:12px}
-#app .field label{font-size:13px;color:#39485c;font-weight:700}
-#app .field input,#app .field select,#app .field textarea,#app .control{border:1px solid #c8d1de;border-radius:2px;min-height:41px;font-size:14px;color:#263447}
-#app .details-form{border:1px solid #d5dce5;border-radius:2px;background:#fff}
-#app .details-form summary{color:#17469a}
-#app .table-wrap{border:1px solid #d5dce5;border-radius:2px;box-shadow:none}
-#app table{font-family:Arial,"Segoe UI",sans-serif;font-size:13px;min-width:740px}
-#app th,#app td{padding:11px 12px;border-bottom:1px solid #e1e6ed}
-#app th{background:#edf2f8;color:#253b60;font-size:12px;font-weight:700;text-transform:none;letter-spacing:0}
-#app td{font-size:13px;line-height:1.45;color:#293649}
-#app tbody tr:nth-child(even){background:#fafbfd}
-#app tbody tr:hover{background:#f2f6fc}
-#app .subline{font-size:12px;color:#5e6b7a}
-#app .status{border-radius:2px;font-size:12px;font-weight:700;padding:5px 7px}
-#app .group-heading{border:1px solid #d5dce5;background:#eef2f7;border-radius:2px}
-#app .support-item,#app .staff-option,#app .session-card{border:1px solid #d5dce5;border-radius:2px;box-shadow:none}
-#app .notice,#app .success-note{border-radius:2px}
-#app .empty{border-radius:2px;background:#fafbfd;border-color:#cbd4e1}
-#app .modal{border-radius:3px;box-shadow:0 14px 40px rgba(16,32,56,.18)}
-#app .xbtn{border-radius:2px}
-#app .summary-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #d5dce5;background:#fff;margin:0 0 20px}
-#app .summary-strip>div{padding:12px 16px;border-right:1px solid #dfe4ec;display:flex;flex-direction:column;gap:3px}
-#app .summary-strip>div:last-child{border-right:0}
-#app .summary-strip span{font-size:12px;color:#5b6878;font-weight:600}
-#app .summary-strip strong{font-size:24px;line-height:1.2;color:#17469a;font-weight:700}
-#app .summary-strip strong small{font-size:12px;color:#6b7685;font-weight:400}
-#app .office-section{background:#fff;border:1px solid #d5dce5;margin:0 0 16px;padding:16px}
-#app .office-section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #e0e5ec}
-#app .office-section-head h2{font-size:18px;margin:0 0 3px}
-#app .office-section-head p{font-size:13px;color:#5c6878;margin:0}
-#app .office-section .filterbar{margin-bottom:12px}
-#app .quick-actions{display:flex;flex-wrap:wrap;gap:8px}
-#app .quick-action{min-height:42px;padding:8px 12px;border:1px solid #cbd4e0;border-radius:2px;box-shadow:none}
-#app .qa-icon{width:28px;height:28px;border-radius:2px}
-#app .footer-note{font-size:12px;color:#667386}
-@media(max-width:1000px){#app .shell{grid-template-columns:205px minmax(0,1fr)}#app .page{padding:22px 18px 36px}}
-@media(max-width:720px){#app .shell{display:block;padding-top:0}#app .topbar{position:relative;height:auto;min-height:62px;padding:10px 13px;flex-wrap:wrap}#app .topbar .left{display:none}#app .sidebar{position:sticky;top:0;z-index:20;min-height:0;flex-direction:row;overflow-x:auto;padding:6px;border-right:0;border-bottom:1px solid #d5dce5}#app .brand,#app .nav-label,#app .side-bottom{display:none}#app .navbtn{white-space:nowrap;flex:0 0 auto}#app .page{padding:18px 12px 30px}#app .summary-strip{grid-template-columns:1fr 1fr}#app .summary-strip>div:nth-child(2){border-right:0}#app .summary-strip>div:nth-child(-n+2){border-bottom:1px solid #dfe4ec}#app .office-section-head{align-items:flex-start;flex-direction:column}#app .page-head{align-items:flex-start;flex-direction:column}#app .head-actions{width:100%}#app .storage-actions{justify-content:flex-end}}
-@media(max-width:420px){#app .summary-strip strong{font-size:21px}#login .hero{padding:0 17px}#login .roles-panel{margin-top:34px;padding:0 16px 32px}}
-@media print{#app .topbar,#app .sidebar{display:none!important}#app .shell{display:block;padding:0}#app .office-section{break-inside:avoid}}
-
 </style>
 </head>
 <body>
 <section id="login">
-  <div class="hero" id="hero">
-    <div class="hero-brand"><img id="heroLogo" alt="School logo"><div><strong>School Inclusion Office</strong><span>Daily cover and staff timetable</span></div></div>
-    <div class="hero-copy"><h1>School Inclusion Office</h1><p>Cover schedule, staff timetable and therapy coordination</p></div>
+  <div class="hero" id="hero"><canvas id="c3d"></canvas>
+    <div class="hero-brand"><img id="heroLogo" alt="School logo"><div><strong>Private School</strong><span>Inclusion Department · Staff Scheduling</span></div></div>
+    <div class="hero-copy"><h1>Clear schedules. Confident cover decisions.</h1><p>One place for the Inclusion Team to review staff timetables, find available cover and coordinate therapy appointments.</p></div>
   </div>
   <div class="roles-panel">
-    <div><span class="pill">SCHOOL STAFF PORTAL</span><h2 style="margin-top:13px">Inclusion Department</h2><p class="muted">Select your authorised staff workspace to manage cover arrangements and timetables.</p></div>
-    <button class="role-choice" data-role="head"><span class="role-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19v-1.5A3.5 3.5 0 0 1 7.5 14h9a3.5 3.5 0 0 1 3.5 3.5V19M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg><span><strong>Inclusion Head · Ms. Minchin</strong><span>Department overview and staff scheduling</span></span></button>
-    <button class="role-choice" data-role="teacher"><span class="role-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5ZM6 10.2v5.1c3.8 3.2 8.2 3.2 12 0v-5.1M21 9v6"/></svg><span><strong>Inclusion Teacher · Ms. Amelia</strong><span>Daily cover, timetables and therapy coordination</span></span></button>
+    <div><span class="pill">STAFF MANAGEMENT</span><h2 style="margin-top:13px">Welcome back</h2><p class="muted">Choose your management view.</p></div>
+    <button class="role-choice" data-role="head"><span class="role-icon">H</span><span><strong>Inclusion Head · Ms. Minchin</strong><span>Department overview and staff scheduling</span></span></button>
+    <button class="role-choice" data-role="teacher"><span class="role-icon">T</span><span><strong>Inclusion Teacher · Ms. Amelia</strong><span>Daily cover, timetables and therapy coordination</span></span></button>
     <div class="demo-note">DEMONSTRATION ONLY · Select Inclusion Head or Inclusion Teacher to enter. Sign out returns to the role selection. All sample names and records are fictional. No LSA login is provided.<br><br>Changes are saved in the browser on this device. They are not shared automatically with other users. Use the backup buttons inside the portal to transfer test records. Do not enter real or confidential student information.</div>
   </div>
 </section>
 <section id="app">
  <div class="shell">
   <aside class="sidebar">
-   <div class="brand"><img id="sideLogo" alt=""><div><strong>School Inclusion Office</strong><span>Cover and timetable administration</span></div></div>
-   <div class="nav-label">SCHOOL OPERATIONS</div>
-   <button class="navbtn" data-view="LSA Cover"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h15l-3-3M20 17H5l3 3"/></svg></span>Cover Schedule</button>
-   <button class="navbtn" data-view="Staff Timetables"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M16 4v16M3 10h18"/></svg></span>Staff Timetable</button>
-   <button class="navbtn active" data-view="Dashboard"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></span>Daily Overview</button>
-   <button class="navbtn" data-view="Therapist Schedule"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Therapy Timetable</button>
-   <div class="nav-label head-only hidden">DEPARTMENT RECORDS</div>
-   <button class="navbtn head-only hidden" data-view="Department Reports"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h8l4 4v14H7zM15 3v5h4M10 12h6M10 16h6"/></svg></span>Department Reports</button>
-   <div class="side-bottom"><div class="user-chip"><strong id="sideUser">Inclusion Head</strong><span id="sideRole" class="muted">Management preview</span></div><button class="navbtn" id="signOut" style="margin-top:8px;width:100%"><span class="navico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-2"/></svg></span>Change role</button></div>
+   <div class="brand"><img id="sideLogo" alt=""><div><strong>Private School</strong><span>Inclusion Scheduling</span></div></div>
+   <div class="nav-label">WORKSPACE</div>
+   <button class="navbtn active" data-view="Dashboard"><span class="navico">⌂</span>Dashboard</button>
+   <button class="navbtn" data-view="Staff Timetables"><span class="navico">▦</span>Staff Timetables</button>
+   <button class="navbtn" data-view="LSA Cover"><span class="navico">⇄</span>LSA Cover</button>
+   <button class="navbtn" data-view="Therapist Schedule"><span class="navico">◷</span>Therapist Schedule</button>
+   <div class="nav-label head-only hidden">DEPARTMENT OVERSIGHT</div>
+   <button class="navbtn head-only hidden" data-view="Department Reports"><span class="navico">▤</span>Department Reports</button>
+   <div class="side-bottom"><div class="user-chip"><strong id="sideUser">Inclusion Head</strong><span id="sideRole" class="muted">Management preview</span></div><button class="navbtn" id="signOut" style="margin-top:8px;width:100%"><span class="navico">↩</span>Change role</button></div>
   </aside>
   <div class="workspace">
-   <header class="topbar"><div class="left"><span class="pill">SCHOOL INCLUSION OFFICE</span><span class="muted small">Cover and timetable administration</span></div><div class="right"><span class="muted small" id="topRole"></span><span class="date-day" id="dateDayLabel"></span><input class="datebox" type="date" id="globalDate" aria-label="Schedule date"><div class="storage-actions"><span class="storage-status" id="storageStatus">Saved on this browser</span><button class="btn secondary backup-btn" id="exportBackup" type="button">Download backup</button><button class="btn secondary backup-btn" id="importBackup" type="button">Restore backup</button><input type="file" id="importBackupFile" accept="application/json,.json" hidden></div></div></header>
+   <header class="topbar"><div class="left"><span class="pill">INCLUSION OPERATIONS</span><span class="muted small">Staff schedules & support cover</span></div><div class="right"><span class="muted small" id="topRole"></span><span class="date-day" id="dateDayLabel"></span><input class="datebox" type="date" id="globalDate" aria-label="Schedule date"><div class="storage-actions"><span class="storage-status" id="storageStatus">Saved on this browser</span><button class="btn secondary backup-btn" id="exportBackup" type="button">Download backup</button><button class="btn secondary backup-btn" id="importBackup" type="button">Restore backup</button><input type="file" id="importBackupFile" accept="application/json,.json" hidden></div></div></header>
    <main id="main" class="page"></main>
   </div>
  </div>
@@ -271,21 +103,6 @@ const PROFILES={
 const BREAKS={KG:[{after:'P2',label:'Break 1 · 09:10–09:30'},{after:'READ',label:'Break 2 · 11:20–11:45'}],Primary:[{after:'P3',label:'Break 1 · 10:00–10:30'},{after:'P5',label:'Break 2 · 12:00–12:30'}],Secondary:[{after:'P3',label:'Break 1 · 10:35–11:00'},{after:'P5',label:'Break 2 · 12:50–13:15'}]};
 const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-
-const UI_ICON_PATHS={
- users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
- userCheck:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM16 11l2 2 4-4"/>',
- calendarCheck:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 14l2 2 5-5"/>',
- clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
- calendar:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18"/>',
- timetable:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 3v18M16 3v18M3 9h18M3 15h18"/>',
- report:'<path d="M4 19V5M4 19h17M8 15l3-4 3 2 5-7"/><path d="M16 6h3v3"/>',
- plus:'<path d="M12 5v14M5 12h14"/>',
- shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/>',
- logout:'<path d="M10 17l5-5-5-5M15 12H3M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/>',
-};
-function uiIcon(name,size=19){return `<svg class="ui-icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${UI_ICON_PATHS[name]||UI_ICON_PATHS.report}</svg>`}
-
 const APP_TIME_ZONE='Asia/Dubai';
 const abuDhabiDateParts=()=>{const parts=new Intl.DateTimeFormat('en-CA',{timeZone:APP_TIME_ZONE,calendar:'gregory',numberingSystem:'latn',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const pick=t=>parts.find(p=>p.type===t)?.value||'00';return {year:Number(pick('year')),month:Number(pick('month')),day:Number(pick('day'))}};
 const isoFromUTCDate=d=>`${d.getUTCFullYear()}-${String(d.getUTCMonth()+1).padStart(2,'0')}-${String(d.getUTCDate()).padStart(2,'0')}`;
@@ -402,46 +219,47 @@ function departmentMetrics(date){
  staff.forEach(sf=>slotsFor(sf.profile||'Primary').forEach(slot=>{const st=getStaffStatus(sf,date,slot);if(availability[st.state]!==undefined)availability[st.state]++;}));
  return {students:students.length,allocated,unallocated,staff:staff.length,lsas:staff.filter(x=>x.kind==='LSA').length,teachers:staff.filter(x=>x.kind==='Inclusion Teacher').length,requests:requests.length,required,covered,uncovered:Math.max(0,required-covered),sectionCounts,therapy,availability,weekday};
 }
-function dailyCoverScheduleTable(date){
- const entries=[];
- getSupportRequests(date).forEach(req=>{
-  const student=getStudent(req.studentId);
-  periodsForRequest(req).forEach(slot=>{
-   const assignment=data.coverAssignments.find(c=>c.requestId===req.id&&c.periodKey===slot.key&&c.date===date);
-   const staff=assignment?getStaff(assignment.staffId):null;
-   entries.push({start:slot.start,period:slot.label,time:`${fmtTime(slot.start)}–${fmtTime(slot.end)}`,student:student?.name||'Student',className:studentClassLabel(student),subject:req.subject||'Classroom support',staff:staff?.name||'Not allocated',covered:!!staff});
-  });
- });
- entries.sort((a,b)=>a.start.localeCompare(b.start));
- if(!entries.length)return '<div class="empty">No cover support has been requested for this date. Record an absence or add a support request when needed.</div>';
- const rows=entries.map(x=>`<tr><td><strong>${esc(x.period)}</strong></td><td>${esc(x.time)}</td><td><strong>${esc(x.student)}</strong><span class="subline">${esc(x.className)}</span></td><td>${esc(x.subject)}</td><td>${esc(x.staff)}</td><td><span class="status ${x.covered?'cover':'absent'}">${x.covered?'Allocated':'Pending'}</span></td></tr>`).join('');
- return `<div class="table-wrap"><table><thead><tr><th>Period</th><th>Time</th><th>Student / class</th><th>Subject</th><th>Cover staff</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-}
-function dashboardTherapyList(date){
- const m=departmentMetrics(date);
- if(!m.therapy.length)return '<div class="empty">No therapy sessions are recorded for this date.</div>';
- return `<div class="table-wrap"><table><thead><tr><th>Time</th><th>Session</th><th>Student</th><th>Room</th><th>Accompanying LSA</th></tr></thead><tbody>${m.therapy.map(x=>{const t=data.therapists.find(y=>y.id===x.therapistId),st=getStudent(x.studentId),sf=getStaff(x.lsaId);return `<tr><td>${fmtTime(x.start)}–${fmtTime(x.end)}</td><td><strong>${esc(t?.type||'Therapy')}</strong><span class="subline">${esc(t?.name||'Therapist')} · ${esc(t?.provider||'')}</span></td><td>${esc(st?.name||'Student')}<span class="subline">${esc(studentClassLabel(st))}</span></td><td>${esc(x.room||t?.room||'Not set')}</td><td>${esc(sf?.name||'Not assigned')}</td></tr>`}).join('')}</tbody></table></div>`;
-}
-function renderDailyOperationsDashboard(isHead){
- const m=departmentMetrics(selectedDate);
- const staffOptions=data.staff.filter(s=>s.active).map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(s.group)}</option>`).join('');
- const coverPct=m.required?Math.round(m.covered/m.required*100):100;
- return `<div class="page-head"><div><div class="official-kicker">INCLUSION DEPARTMENT · DAILY OPERATIONS</div><h1 style="margin-top:5px">Daily Cover and Timetable</h1><p>${isHead?'Department overview and daily staffing decisions':'Daily staff coordination and cover planning'} · ${esc(dayTitle(selectedDate))}</p></div><div class="head-actions"><button class="btn" data-go="LSA Cover">Open cover schedule</button><button class="btn secondary" data-go="Staff Timetables">View staff timetable</button>${isHead?'<button class="btn secondary" data-go="Department Reports">Department reports</button>':''}</div></div>
- <div class="summary-strip" aria-label="Daily cover summary">
-  <div><span>Support requests</span><strong>${m.requests}</strong></div>
-  <div><span>Periods still needing cover</span><strong>${m.required-m.covered}</strong></div>
-  <div><span>Periods allocated</span><strong>${m.covered} <small>of ${m.required}</small></strong></div>
-  <div><span>Cover allocation</span><strong>${coverPct}%</strong></div>
+function renderHeadDashboard(){
+ const m=departmentMetrics(selectedDate),maxSection=Math.max(1,...m.sectionCounts.map(x=>x.count)),capacityTotal=Math.max(1,Object.values(m.availability).reduce((a,b)=>a+b,0)),capacityWidth=key=>m.availability[key]?Math.max(4,Math.round(m.availability[key]/capacityTotal*100)):0;
+ const sectionBars=m.sectionCounts.filter(x=>x.count>0).map(x=>`<div class="bar-row"><span>${esc(x.group)}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.max(5,Math.round(x.count/maxSection*100))}%"></div></div><strong>${x.count}</strong></div>`).join('')||'<div class="empty">No student records have been added.</div>';
+ const coveragePct=m.required?Math.round(m.covered/m.required*100):100;
+ const attention=[];
+ if(m.unallocated)attention.push(`<div class="support-item"><div><strong>${m.unallocated} student(s) without a primary LSA</strong><small>Review the student allocation roster.</small></div><button class="btn secondary smallbtn" data-go="Staff Timetables">Review</button></div>`);
+ if(m.uncovered)attention.push(`<div class="support-item"><div><strong>${m.uncovered} period(s) still need cover</strong><small>Some support requests do not yet have a confirmed staff member.</small></div><button class="btn secondary smallbtn" data-go="LSA Cover">Arrange cover</button></div>`);
+ if(!attention.length)attention.push('<div class="success-note">No unallocated students or uncovered requested periods are recorded for this date.</div>');
+ const therapyList=m.therapy.slice(0,5).map(x=>{const t=data.therapists.find(y=>y.id===x.therapistId),st=getStudent(x.studentId),sf=getStaff(x.lsaId);return `<div class="session-card"><strong>${fmtTime(x.start)}–${fmtTime(x.end)} · ${esc(t?.type||'Therapy')} · ${esc(st?.name||'Student')}</strong><small>${esc(t?.name||'Therapist')} · ${esc(st?studentClassLabel(st):'')} · LSA: ${esc(sf?.name||'Not assigned')}</small></div>`}).join('')||'<div class="empty">No therapy sessions are scheduled for this date.</div>';
+ return `<div class="page-head"><div><span class="pill">INCLUSION HEAD · DEPARTMENT OVERVIEW</span><h1 style="margin-top:11px">${greeting()}, Ms. Minchin</h1><p>Department snapshot for ${esc(dayTitle(selectedDate))}. This view summarises scheduling and allocation records, not student learning progress.</p></div><div class="head-actions"><button class="btn secondary" data-go="Department Reports">Open department reports</button></div></div>
+ <div class="metric-grid">
+  <div class="metric-card"><div class="metric-icon">♧</div><div class="metric-value">${m.students}</div><div class="metric-label">SEN students</div><div class="metric-help">Across all school sections</div></div>
+  <div class="metric-card"><div class="metric-icon">✓</div><div class="metric-value">${m.allocated}/${m.students}</div><div class="metric-label">Primary LSA allocated</div><div class="metric-help">${m.unallocated} without an active allocation</div></div>
+  <div class="metric-card"><div class="metric-icon">⇄</div><div class="metric-value">${m.uncovered}</div><div class="metric-label">Uncovered periods</div><div class="metric-help">${m.required} support periods requested</div></div>
+  <div class="metric-card"><div class="metric-icon">◷</div><div class="metric-value">${m.therapy.length}</div><div class="metric-label">Therapy sessions</div><div class="metric-help">Scheduled for this day</div></div>
  </div>
- <section class="office-section daily-board"><div class="office-section-head"><div><h2>Daily cover schedule</h2><p>Review each student period and confirm the staff member assigned to provide support.</p></div><button class="btn secondary smallbtn" data-go="LSA Cover">Manage cover</button></div>${dailyCoverScheduleTable(selectedDate)}</section>
- <section class="office-section timetable-preview-card"><div class="office-section-head"><div><h2>Staff timetable and availability</h2><p>Select a staff member to check their timetable, current allocation and available periods.</p></div><button class="btn secondary smallbtn" data-go="Staff Timetables">View all staff</button></div>
-  <div class="filterbar"><div class="field"><label for="dashStaff">Staff member</label><select id="dashStaff" class="control" ${staffOptions?'':'disabled'}>${staffOptions||'<option>No staff records</option>'}</select></div></div><div id="dashPreview"></div>
- </section>
- <section class="office-section therapy-board"><div class="office-section-head"><div><h2>Therapy timetable</h2><p>Appointments, rooms, students and accompanying staff for ${esc(dayName(selectedDate))}.</p></div><button class="btn secondary smallbtn" data-go="Therapist Schedule">View therapy timetable</button></div>${dashboardTherapyList(selectedDate)}</section>
- <p class="footer-note">Use the school's approved bell schedule when confirming cover. This page is for operational scheduling and does not record learning progress.</p>`;
+ <div class="quick-actions">
+  <button class="quick-action" data-go="LSA Cover"><span class="qa-icon">⇄</span><span><strong>Review LSA Cover</strong><span>Support needs and available staff</span></span></button>
+  <button class="quick-action" data-go="Staff Timetables"><span class="qa-icon">▦</span><span><strong>Staff Timetables</strong><span>Review all school sections</span></span></button>
+  <button class="quick-action" data-go="Therapist Schedule"><span class="qa-icon">◷</span><span><strong>Therapist Schedule</strong><span>Appointments, rooms and LSA support</span></span></button>
+  <button class="quick-action" data-go="Department Reports"><span class="qa-icon">▤</span><span><strong>Department Reports</strong><span>Generate and export reports</span></span></button>
+ </div>
+ <div class="grid2">
+  <div class="card"><div class="section-title" style="margin-top:0"><div><h3>Students by school section</h3><p class="muted small">Current roster distribution</p></div><span class="pill">${m.students} total</span></div><div class="bar-list">${sectionBars}</div></div>
+  <div class="card"><div class="section-title" style="margin-top:0"><div><h3>Cover completion</h3><p class="muted small">Confirmed cover against requested periods</p></div><span class="pill ${m.uncovered?'amber':'green'}">${coveragePct}%</span></div><div class="metric-value" style="font-family:Fraunces,Georgia,serif;font-size:28px">${m.covered} / ${m.required}</div><div class="progress-track"><div class="progress-fill" style="width:${coveragePct}%"></div></div><p class="muted small">${m.uncovered?`${m.uncovered} requested period(s) still need a confirmed staff member.`:'No outstanding cover periods are recorded.'}</p><div class="section-title"><h3>Staff capacity snapshot</h3><span class="muted small">Across staff-period slots</span></div><div class="bar-list"><div class="bar-row"><span>Available</span><div class="bar-track"><div class="bar-fill" style="width:${capacityWidth('available')}%"></div></div><strong>${m.availability.available}</strong></div><div class="bar-row"><span>Cover</span><div class="bar-track"><div class="bar-fill" style="background:var(--gold);width:${capacityWidth('cover')}%"></div></div><strong>${m.availability.cover}</strong></div><div class="bar-row"><span>Therapy</span><div class="bar-track"><div class="bar-fill" style="background:var(--purple);width:${capacityWidth('therapy')}%"></div></div><strong>${m.availability.therapy}</strong></div></div></div>
+ </div>
+ <div class="grid2" style="margin-top:16px"><div class="card"><div class="section-title" style="margin-top:0"><div><h3>Needs attention</h3><p class="muted small">Items requiring management review</p></div></div><div class="support-list">${attention.join('')}</div></div><div class="card"><div class="section-title" style="margin-top:0"><div><h3>Therapy schedule</h3><p class="muted small">${esc(dayTitle(selectedDate))}</p></div><button class="btn secondary smallbtn" data-go="Therapist Schedule">View schedule</button></div>${therapyList}</div></div>
+ <p class="footer-note">Management snapshot only · Counts are calculated from the demo roster, cover assignments and therapy timetable. They do not measure student progress.</p>`;
 }
-function renderHeadDashboard(){return renderDailyOperationsDashboard(true)}
-function renderTeacherDashboard(){return renderDailyOperationsDashboard(false)}
+function renderTeacherDashboard(){const staffOptions=data.staff.filter(s=>s.active).map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(s.group)}</option>`).join('');return `
+ <div class="page-head"><div><span class="pill">INCLUSION TEACHER</span><h1 style="margin-top:11px">${greeting()}, Ms. Amelia</h1><p>Here is your staff scheduling workspace for ${esc(dayTitle(selectedDate))}.</p></div></div>
+ <div class="quick-actions">
+  <button class="quick-action" data-go="LSA Cover"><span class="qa-icon">⇄</span><span><strong>Plan LSA Cover</strong><span>See support needs and available staff</span></span></button>
+  <button class="quick-action" data-go="Staff Timetables"><span class="qa-icon">▦</span><span><strong>Staff Timetables</strong><span>View staff by school section</span></span></button>
+  <button class="quick-action" data-go="Therapist Schedule"><span class="qa-icon">◷</span><span><strong>Therapist Schedule</strong><span>Coordinate sessions and LSA support</span></span></button>
+  <button class="quick-action" id="openRoster"><span class="qa-icon">＋</span><span><strong>Add Staff / Student</strong><span>Update the scheduling roster</span></span></button>
+ </div>
+ <div class="card"><div class="section-title" style="margin-top:0"><div><h3>Staff timetable preview</h3><p class="muted small">Select a staff member to review their schedule and current availability.</p></div><span class="pill">${esc(dayTitle(selectedDate))}</span></div>
+  <div class="filterbar"><div class="field"><label for="dashStaff">Staff member</label><select id="dashStaff" class="control">${staffOptions}</select></div><button class="btn secondary" data-go="Staff Timetables">Open full timetable</button></div><p class="muted small" style="margin:0 0 10px">The timetable profile is saved with each staff member. Their correct KG, Primary or Secondary times appear automatically.</p><div id="dashPreview"></div>
+ </div>
+ <p class="footer-note">This is a scheduling demonstration with fictional records. Changes are saved in this browser only.</p>`}
 function renderDashboard(){return role==='head'?renderHeadDashboard():renderTeacherDashboard()}
 function previewStaffTable(staffId){const staff=getStaff(staffId)||data.staff.find(x=>x.active);if(!staff)return'<div class="empty">Add staff to start building the timetable.</div>';const slots=slotsFor(staff.profile);return `<div class="table-wrap"><table><thead><tr><th>Period</th><th>Time</th><th>${esc(staff.name)} · ${esc(staff.group)}</th></tr></thead><tbody>${slots.map(slot=>{const status=getStaffStatus(staff,selectedDate,slot);return `<tr><td><strong>${slot.label}</strong></td><td>${fmtTime(slot.start)}–${fmtTime(slot.end)}</td><td><span class="status ${status.state}">${esc(status.label)}</span></td></tr>`}).join('')}</tbody></table></div>`}
 function studentSupportStatus(st,date){
@@ -491,7 +309,7 @@ function renderDepartmentReports(){
 function downloadDepartmentReportCSV(){const report=currentReportData;if(!report?.columns?.length){alert('Generate a report first.');return}const quote=v=>`"${String(v??'').replace(/"/g,'""')}"`;const csv=[report.columns,...report.rows].map(row=>row.map(quote).join(',')).join('\r\n');const blob=new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`${report.title.replace(/[^a-z0-9]+/gi,'_')}_${selectedDate}.csv`;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url)}
 function renderStaffTimetables(){const groups=['All sections',...GROUPS,'Inclusion Team'];const rows=data.staff.filter(s=>s.active&&(selectedGroup==='All sections'||s.group===selectedGroup));const groupsToShow=selectedGroup==='All sections'?GROUPS.concat(['Inclusion Team']):[selectedGroup];let content='';groupsToShow.forEach(g=>{const members=rows.filter(s=>s.group===g);if(!members.length)return;const profs=[...new Set(members.map(s=>s.profile))];profs.forEach(profile=>{const slots=slotsFor(profile);content+=`<div class="group-heading"><strong>${esc(g)} <span class="pill" style="margin-left:7px">${members.filter(s=>s.profile===profile).length} staff</span></strong><span>${profile} timetable</span></div><div class="table-wrap"><table><thead><tr><th>Staff member</th><th>Role</th><th>Primary student</th>${slots.map(x=>`<th>${x.label}<span class="subline">${fmtTime(x.start)}–${fmtTime(x.end)}</span></th>`).join('')}</tr></thead><tbody>${members.filter(s=>s.profile===profile).map(s=>{const st=getStudent(s.studentId);return `<tr><td class="staff-name">${esc(s.name)}</td><td>${esc(s.kind)}</td><td>${st?`${esc(st.name)}<span class="subline">${esc(st.className)} · ${esc(st.group)}</span>`:'<span class="muted">Not assigned</span>'}</td>${slots.map(x=>{const v=getStaffStatus(s,selectedDate,x);return `<td class="status-cell"><span class="status ${v.state}">${esc(v.label)}</span></td>`}).join('')}</tr>`}).join('')}</tbody></table></div>`})});
  const studentOptions=data.students.map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(studentClassLabel(s))}</option>`).join('');const staffOptions=data.staff.filter(s=>s.kind==='LSA'&&s.active).map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(s.group)}</option>`).join('');
- return `<div class="page-head"><div><h1>Staff Timetable</h1><p>Review staff allocations and availability using the school timetable and section structure.</p></div><div class="head-actions"><button class="btn" id="openAddStaff">＋ Add staff</button><button class="btn secondary" id="openAddStudent">＋ Add student</button></div></div>
+ return `<div class="page-head"><div><h1>Staff Timetables</h1><p>Review the Inclusion Team's LSA allocation and availability by school section.</p></div><div class="head-actions"><button class="btn" id="openAddStaff">＋ Add staff</button><button class="btn secondary" id="openAddStudent">＋ Add student</button></div></div>
  <div class="notice">The staffing layout follows the bulletin's eight sections: KG, Resource Unit, Gr1–2, Gr3, Gr4, Gr5, MS and HS. Resource Unit is a separate staff group; select the learner's KG, Primary or Secondary timetable profile when adding a Resource Unit student.</div>
  <div class="filterbar"><div class="field"><label for="groupFilter">School section</label><select id="groupFilter" class="control">${groups.map(g=>`<option ${selectedGroup===g?'selected':''}>${g}</option>`).join('')}</select></div><div class="field"><label for="staffDate">Date</label><input id="staffDate" class="control" type="date" value="${selectedDate}"></div><button class="btn secondary" onclick="window.print()">Print schedules</button></div>
  <div class="legend"><span><i class="swatch" style="background:var(--teal)"></i>Available</span><span><i class="swatch" style="background:var(--blue)"></i>With primary student</span><span><i class="swatch" style="background:var(--gold)"></i>Cover</span><span><i class="swatch" style="background:var(--purple)"></i>Therapy</span><span><i class="swatch" style="background:var(--red)"></i>Absent</span></div>
@@ -534,13 +352,13 @@ function renderCover(){
   <p class="muted small">Availability checks use each staff member's timetable, existing cover, absence and therapy commitments. A covering LSA can accompany the student to a scheduled therapy session for that same student.</p>`;
  }
  const coverRows=data.coverAssignments.filter(c=>c.date===selectedDate).map(c=>{const st=getStudent(c.studentId),sf=getStaff(c.staffId);return `<tr><td>${esc(sf?.name||'')}</td><td>${esc(st?.name||'')}</td><td>${esc(studentClassLabel(st))}</td><td>${esc(c.periodLabel)}</td><td>${esc(c.subject||'Classroom support')}</td><td>${fmtTime(c.start)}–${fmtTime(c.end)}</td></tr>`}).join('');
- return `<div class="page-head"><div><h1>Cover Schedule</h1><p>Review support requests and allocate available staff by period or for the full school day.</p></div><div class="head-actions"><button class="btn" id="openSupport">＋ Add support request</button><button class="btn secondary" id="openAbsence">Record absence</button></div></div>
+ return `<div class="page-head"><div><h1>LSA Cover Planner</h1><p>Assign different staff for different periods. The timetable checks availability before each allocation.</p></div><div class="head-actions"><button class="btn" id="openSupport">＋ Add support request</button><button class="btn secondary" id="openAbsence">Record absence</button></div></div>
  <div class="filterbar"><div class="field"><label for="coverDate">Date</label><input id="coverDate" class="control" type="date" value="${selectedDate}"></div><span class="pill">Period-by-period or whole day</span></div>
  <div class="grid2"><div class="card"><div class="section-title" style="margin-top:0"><div><h3>Students needing support</h3><p class="muted small">Primary LSA absence and additional support requests.</p></div><span class="pill amber">${reqs.length} request(s)</span></div><div class="support-list">${reqHtml}</div></div><div class="card"><div class="section-title" style="margin-top:0"><div><h3>Cover allocation</h3><p class="muted small">Choose an available staff member separately for each period.</p></div></div>${periodHtml}</div></div>
- <div class="card" style="margin-top:16px"><div class="section-title" style="margin-top:0"><div><h3>Daily cover record</h3><p class="muted small">Substitution list in the same structure as the school bulletin.</p></div><button class="btn secondary smallbtn" onclick="window.print()">Print cover list</button></div><div class="table-wrap"><table><thead><tr><th>Substitute staff</th><th>Student</th><th>Class</th><th>Period</th><th>Subject</th><th>Time</th></tr></thead><tbody>${coverRows||'<tr><td colspan="6" class="muted">No cover assigned yet.</td></tr>'}</tbody></table></div></div>`
+ <div class="card" style="margin-top:16px"><div class="section-title" style="margin-top:0"><div><h3>Today's cover allocation</h3><p class="muted small">Substitution list in the same structure as the school bulletin.</p></div><button class="btn secondary smallbtn" onclick="window.print()">Print cover list</button></div><div class="table-wrap"><table><thead><tr><th>Substitute staff</th><th>Student</th><th>Class</th><th>Period</th><th>Subject</th><th>Time</th></tr></thead><tbody>${coverRows||'<tr><td colspan="6" class="muted">No cover assigned yet.</td></tr>'}</tbody></table></div></div>`
 }
 function renderTherapy(){const wd=dateWeekday(selectedDate);const sessions=data.therapySessions.filter(s=>s.days.includes(wd)).sort((a,b)=>a.start.localeCompare(b.start));const therapistOptions=data.therapists.map(t=>`<option value="${t.id}">${esc(t.name)} · ${esc(t.type)} · ${esc(t.provider)}</option>`).join('');const studentOptions=data.students.map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(studentClassLabel(s))}</option>`).join('');const lsaOptions=data.staff.filter(s=>s.kind==='LSA'&&s.active).map(s=>`<option value="${s.id}">${esc(s.name)} · ${esc(s.group)}</option>`).join('');
- return `<div class="page-head"><div><h1>Therapy Timetable</h1><p>Coordinate therapist appointments, rooms, students and accompanying LSAs alongside the school day.</p></div><div class="head-actions"><button class="btn" id="openTherapist">＋ Add therapist</button><button class="btn secondary" id="openSession">＋ Add session</button></div></div>
+ return `<div class="page-head"><div><h1>Therapist Schedule</h1><p>Coordinate therapist appointments, rooms, students and accompanying LSAs.</p></div><div class="head-actions"><button class="btn" id="openTherapist">＋ Add therapist</button><button class="btn secondary" id="openSession">＋ Add session</button></div></div>
  <div class="notice">Providers and therapy types follow the school schedule format: ACPN, AMANA, HARLEY STREET and MAWHEBA; OT, SLT and ABA. Therapist names are fictional demo names inspired by characters from popular Filipino films of the 1990s.</div>
  <div class="filterbar"><div class="field"><label for="therapyDate">Date</label><input class="control" id="therapyDate" type="date" value="${selectedDate}"></div><span class="pill purple">${sessions.length} session(s) scheduled · ${esc(days[wd]||'')}</span></div>
  <div class="grid2"><div class="card"><div class="section-title" style="margin-top:0"><h3>Today's therapy appointments</h3></div>${sessions.length?sessions.map(s=>{const t=data.therapists.find(x=>x.id===s.therapistId),st=getStudent(s.studentId),lsa=getStaff(s.lsaId);return `<div class="session-card"><strong>${fmtTime(s.start)}–${fmtTime(s.end)} · ${esc(t?.type||'Therapy')} · ${esc(st?.name||'Student')}</strong><small>${esc(t?.name||'Therapist')} · ${esc(t?.provider||'Provider')} · ${esc(t?.room||s.room||'Room')}</small><small>Class: ${esc(studentClassLabel(st))} · Accompanying LSA: ${esc(lsa?.name||'Not assigned')}</small></div>`}).join(''):'<div class="empty">No therapy sessions entered for this day. Add the therapist and appointment times to build the schedule.</div>'}</div>
@@ -583,7 +401,7 @@ $('#importBackup').addEventListener('click',()=>$('#importBackupFile').click());
 $('#importBackupFile').addEventListener('change',e=>{restoreBackupFile(e.target.files?.[0]);e.target.value=''});
 window.addEventListener('storage',e=>{if(e.key===STORE&&e.newValue){try{const incoming=JSON.parse(e.newValue);if(incoming&&Array.isArray(incoming.staff)&&Array.isArray(incoming.students)){data=incoming;setStorageStatus('Updated from another open tab');render()}}catch(err){}}});
 $('#heroLogo').src=LOGO;$('#sideLogo').src=LOGO;
-;
+(function(){const hero=$('#hero');try{if(!window.THREE||matchMedia('(prefers-reduced-motion: reduce)').matches)throw 0;const renderer=new THREE.WebGLRenderer({canvas:$('#c3d'),antialias:true,alpha:true});const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,50);camera.position.set(0,1.2,9);scene.add(new THREE.AmbientLight(0xffffff,.75));const light=new THREE.DirectionalLight(0xffffff,.8);light.position.set(4,6,5);scene.add(light);const group=new THREE.Group(),meshes=[];[0x243b63,0xc9962b,0x23847f,0x7187b8].forEach((color,i)=>{const mesh=new THREE.Mesh(new THREE.BoxGeometry(1.25,1.25,1.25),new THREE.MeshStandardMaterial({color,roughness:.55}));mesh.position.set((i-1.5)*1.7,(i%2)*1.0-.4,(i%3)*-.45);group.add(mesh);meshes.push(mesh)});group.position.y=1.25;scene.add(group);const resize=()=>{const w=hero.clientWidth,h=hero.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};resize();window.addEventListener('resize',resize);renderer.setPixelRatio(Math.min(devicePixelRatio,2));(function animate(t){requestAnimationFrame(animate);if(document.hidden)return;meshes.forEach((mesh,i)=>{mesh.rotation.y=t/2800+i;mesh.rotation.x=Math.sin(t/2300+i)*.18;mesh.position.y=(i%2)*1.0-.4+Math.sin(t/1500+i)*.1});renderer.render(scene,camera)})(0)}catch(e){hero.classList.add('nogl')}})();
 // Initial state uses fictional records only. The sample split-cover date is calculated as the next Monday in Abu Dhabi time.
 </script>
 </body>
